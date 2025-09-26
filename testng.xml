@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+    
+    <class name="Hopscotchtestcases.TC_001_login"/>
+    <class name="Hopscotchtestcases.TC_002_loginandsearch"/>
+      <class name="Hopscotchtestcases.TC_003_addtocart"/>
+      <class name="Hopscotchtestcases.TC_004_paymentpage"/>
+      
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
